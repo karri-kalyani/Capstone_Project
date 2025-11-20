@@ -1,0 +1,16 @@
+# Ignore all node_modules folders (frontend, etc.)
+node_modules/
+
+# Ignore Python virtual environments
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Build outputs
+dist/
+build/
+
+# Environment files
+.env
